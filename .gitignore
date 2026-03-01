@@ -1,0 +1,22 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# Environment variables
+.env
+
+# macOS System Files (Do not upload these!)
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Results (Optional: Uncomment if you want to exclude generated plots/images)
+# results/
+# data/
